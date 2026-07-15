@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  >
+
+  <title>سلة المشتريات</title>
+
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+
+<body>
+  <header class="header">
+    <div class="container header-content">
+      <a href="/" class="logo">متجري</a>
+
+      <nav class="nav">
+        <a href="/">الرئيسية</a>
+        <a href="/#products">المنتجات</a>
+        <a href="#">تسجيل الدخول</a>
+        <a href="/cart.html">
+          السلة
+          <span class="cart-badge" id="cart-count">0</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="cart-page">
+    <div class="container">
+      <div class="section-heading">
+        <div>
+          <span>مشترياتك</span>
+          <h1>سلة المشتريات</h1>
+        </div>
+
+        <a href="/" class="continue-link">
+          متابعة التسوق
+        </a>
+      </div>
+
+      <div id="empty-cart" class="message hidden">
+        <h2>السلة فارغة</h2>
+        <p>لم تقم بإضافة أي منتج حتى الآن.</p>
+
+        <a href="/" class="primary-button">
+          تصفح المنتجات
+        </a>
+      </div>
+
+      <div class="cart-layout" id="cart-layout">
+        <section id="cart-items" class="cart-items"></section>
+
+        <aside class="cart-summary">
+          <h2>ملخص الطلب</h2>
+
+          <div class="summary-row">
+            <span>عدد القطع</span>
+            <strong id="summary-quantity">0</strong>
+          </div>
+
+          <div class="summary-row">
+            <span>المجموع</span>
+            <strong id="summary-total">0 دولار</strong>
+          </div>
+
+          <button
+            class="checkout-button"
+            id="checkout-button"
+            type="button"
+          >
+            إتمام الطلب
+          </button>
+
+          <button
+            class="clear-cart-button"
+            id="clear-cart-button"
+            type="button"
+          >
+            إفراغ السلة
+          </button>
+        </aside>
+      </div>
+    </div>
+  </main>
+
+  <script src="/js/cart.js"></script>
+</body>
+</html>
